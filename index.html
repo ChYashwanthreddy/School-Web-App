@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Valley School</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="logo">🏫 Green Valley School</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#notice">Notice</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Learning Today, Leading Tomorrow</h1>
+    <p>Admissions Open for 2026 • Nursery to Grade 10</p>
+    <button onclick="showAdmissionStatus()">Check Admission Status</button>
+    <p class="result" id="result"></p>
+  </section>
+
+  <section class="content">
+    <div class="box" id="about">
+      <h2>About Our School</h2>
+      <p>
+        Green Valley School provides quality education with smart classrooms,
+        experienced faculty, and strong student support.
+      </p>
+    </div>
+
+    <div class="box" id="programs">
+      <h2>Programs</h2>
+      <ul>
+        <li>📘 Primary Education</li>
+        <li>🧪 Science & Computer Lab</li>
+        <li>🎨 Arts & Cultural Activities</li>
+        <li>⚽ Sports & Fitness</li>
+      </ul>
+    </div>
+
+    <div class="box" id="notice">
+      <h2>Notice Board</h2>
+      <p id="noticeText">Click the button below to view today’s notice.</p>
+      <button class="secondary" onclick="showNotice()">Show Notice</button>
+    </div>
+
+    <div class="box" id="contact">
+      <h2>Contact</h2>
+      <p><b>Phone:</b> +91 90000 11111</p>
+      <p><b>Email:</b> admissions@gvs-school.com</p>
+      <p><b>Location:</b> Hyderabad, India</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Green Valley School | Static Demo Website</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
